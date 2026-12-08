@@ -25,7 +25,7 @@ vision_params:
   confidence_threshold: 0.99
 
 rag_params:
-  embedding_model: "intfloat/multilingual-e5-base"
+  embedding_model: "gemini-embedding-001"
   chunk_size: 1000
   chunk_overlap: 200
   top_k: 3

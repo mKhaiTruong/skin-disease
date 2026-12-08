@@ -21,7 +21,7 @@ agent_config:
   db_dir: artifacts/agent/predictions.db
 
 vision_config:
-  api_url: "http://localhost:8000/predict"
+  api_url: "http://localhost:7860/predict"
 
 rag_config:
   pdf_path: data/DaLieu.pdf
